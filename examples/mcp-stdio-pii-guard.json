@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "amazingcat": {
+      "command": "amazingcat-mcp",
+      "args": [
+        "--plan",
+        "free",
+        "--privacy",
+        "pii-guard"
+      ],
+      "env": {
+        "AMAZINGCAT_TOKEN": "YOUR_TOKEN_FROM_BOT",
+        "AMAZINGCAT_PII_GUARD_PORT": "8080"
+      }
+    }
+  }
+}

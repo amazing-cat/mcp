@@ -1,0 +1,55 @@
+{
+  "name": "amazingcat-mcp",
+  "version": "0.1.0",
+  "description": "Кот. — MCP-сервер для юристов. Судебная практика России и законодательство для локальных LLM (Ollama, Llama, LM Studio) и ИИ-ассистентов.",
+  "type": "module",
+  "bin": {
+    "amazingcat-mcp": "bin/amazingcat-mcp.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "docs",
+    "scripts",
+    "requirements-pii-guard.txt"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "check": "node --check bin/amazingcat-mcp.js && node --check src/bridge.js && node --check src/cli.js && node --check src/privacy.js && node --check examples/ollama-local.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "legaltech",
+    "russian-law",
+    "court-practice",
+    "judicial-practice",
+    "legal-research",
+    "chatgpt",
+    "claude",
+    "cursor",
+    "codex",
+    "sudrf",
+    "amazingcat",
+    "судебная практика",
+    "судебные акты",
+    "юристы",
+    "законодательство",
+    "ollama",
+    "llama",
+    "lm-studio",
+    "local-llm",
+    "локальные языковые модели",
+    "конфиденциальная юридическая работа"
+  ],
+  "homepage": "https://mcp.amazingcat.net/",
+  "license": "MIT",
+  "mcpName": "net.amazingcat/kot"
+}

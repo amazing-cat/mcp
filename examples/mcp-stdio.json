@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "amazingcat": {
+      "command": "amazingcat-mcp",
+      "args": [
+        "--plan",
+        "free",
+        "--privacy",
+        "direct"
+      ],
+      "env": {
+        "AMAZINGCAT_TOKEN": "YOUR_TOKEN_FROM_BOT"
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Optional; code maintained by upstream, not copied into AmazingCat.
+pii-guard[ner,server] @ git+https://github.com/redmadrobot-rnd/pii-guard.git@24230abb72949a9f85499244dd4f15a0ad0cdd9e

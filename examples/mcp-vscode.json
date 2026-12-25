@@ -1,0 +1,1 @@
+{"inputs":[{"type":"promptString","id":"kot-token","description":"Токен Кота","password":true}],"servers":{"amazingcat":{"type":"stdio","command":"amazingcat-mcp","env":{"AMAZINGCAT_TOKEN":"${input:kot-token}"}}}}

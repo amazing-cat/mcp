@@ -1,0 +1,4 @@
+[mcp_servers.amazingcat]
+command = "amazingcat-mcp"
+args = ["--plan", "free"]
+env_vars = ["AMAZINGCAT_TOKEN"]

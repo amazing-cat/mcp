@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.amazingcat/kot",
+  "title": "Кот. / AmazingCat — судебная практика",
+  "description": "Кот. — MCP-сервер для поиска судебной практики и законов России, мониторинга дел и вычитки текста.",
+  "version": "0.1.0",
+  "websiteUrl": "https://mcp.amazingcat.net/",
+  "remotes": [
+    {"type": "streamable-http", "url": "https://mcp.amazingcat.net/mcp"}
+  ]
+}
